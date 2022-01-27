@@ -2,7 +2,7 @@
 
 ## Troubleshooting / FAQ
 
-### Prerequisistes
+### Prerequisites
 
 Here are some tools that you will need to install before building this project.
 
