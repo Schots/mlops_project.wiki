@@ -1,5 +1,3 @@
-# First contribution Tutorial
-
 If you already forked, cloned, and installed the requirements you can try this example:
 
 The objective is to create your Branch and Pull Request, with a simple script as you will do when have been contributing to this project.
