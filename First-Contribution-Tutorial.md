@@ -1,6 +1,6 @@
 # First contribution Tutorial
 
-If you already forked and cloned and installed the requirements:
+If you already forked & cloned and installed the requirements:
     
 1.  Create a branch called new_branch
 
