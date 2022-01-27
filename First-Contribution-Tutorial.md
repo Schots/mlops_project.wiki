@@ -1,0 +1,92 @@
+# First contribution Tutorial
+
+If you already forked and cloned and installed the requirements:
+    
+1.  Create a branch called new_branch
+
+    ```sh
+    git checkout -b new_branch          # swith to the new_branch
+    ```
+
+2.  Create a Python script.py
+
+    ```sh
+    sudo nano script.py                 # to save type 'CRTL+X -> Yes or y -> Enter'
+    ```
+
+3.  Write the following program.
+
+    _script.py_ :
+
+    ```Python
+    from passlib.context import CryptContext
+
+    pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
+
+    hashed_password = pwd_context.hash("my_password")
+
+    print(hashed_password)
+
+    ```
+    
+4.  Make the script readable, writable and executable by giving permissions.
+
+    ```sh
+    sudo chmod +777 script.py           # add permission to the file
+    ```
+
+5.  Put dependencies on the right files. 
+
+    As the script needs on ***passlib*** library, edit the _requirements.in_ file and include this dependency.
+
+    _requirements.in_ :
+
+    ```
+    passlib
+    ```
+    
+6.  Reinstall all dependencies of the project, which will also install the new dependencies that you have included in the requirements files.
+
+    ```sh
+    make requirements
+    ```
+
+7.  Test your script
+
+    ```sh
+    python3 script.py
+    ```
+
+    If everything works fine you will see something like this output, a hashed password
+
+    ```sh
+    $2b$12$B.Xs4nChoe87oXAFM.QHNe7UkSWBWHh0ZuShzs/weKzKPoMKB.cbi
+    ```
+
+8.  Now commit your changes.
+    
+    The pre-commit will be triggered and your code quality will be tested.
+
+    If necessary the pre-commit will perform formatting in your code and you will need to add o these modifications before trying to commit again
+    
+    ```sh
+    git add script.py                   # add the file created
+    git add requirements.in             # add the requirements changes
+    git commit -m "First commit"        # commit the changes
+    ```
+
+9.  Finnaly you can push your changes.
+
+    You modifications will be synced on your forked repo.
+    
+    ```sh
+    git push
+    ```
+
+    after this few steps, the following message will be displayed on your repository.
+
+    <img src=img/contribute/pushed.png>
+
+    now you can create your own [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
+
+<br>
