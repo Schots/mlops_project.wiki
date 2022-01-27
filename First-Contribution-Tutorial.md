@@ -1,20 +1,28 @@
 # First contribution Tutorial
 
-If you already forked & cloned and installed the requirements:
+If you already forked, cloned, and installed the requirements you can try this example:
+
+The objective is to create your Branch and Pull Request, with a simple script as you will do when have been contributing to this project.
     
 1.  Create a branch called new_branch
+    
+    If you want to help to create new functionalities or change anything inside this project, you will do the changes on your branch and at the end of the process request your changes to be merged into main.
 
     ```sh
     git checkout -b new_branch          # swith to the new_branch
     ```
 
 2.  Create a Python script.py
+    
+    This script simulates how to start the process, first, you will create some code, like a script to clean data, or perform transformations.
 
     ```sh
     sudo nano script.py                 # to save type 'CRTL+X -> Yes or y -> Enter'
     ```
 
 3.  Write the following program.
+ 
+    Ignore the subject of this script, is just for teaching purposes.
 
     _script.py_ :
 
@@ -30,6 +38,8 @@ If you already forked & cloned and installed the requirements:
     ```
     
 4.  Make the script readable, writable, and executable by giving permissions.
+
+    This step is just in case you're following this tutorial in the terminal, and to avoid problems. (Git hooks will try to read and edit this file, you don't grand the permissions, may your get some errors).
 
     ```sh
     sudo chmod +777 script.py           # add permission to the file
