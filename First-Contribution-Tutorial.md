@@ -29,7 +29,7 @@ If you already forked & cloned and installed the requirements:
 
     ```
     
-4.  Make the script readable, writable and executable by giving permissions.
+4.  Make the script readable, writable, and executable by giving permissions.
 
     ```sh
     sudo chmod +777 script.py           # add permission to the file
@@ -75,17 +75,17 @@ If you already forked & cloned and installed the requirements:
     git commit -m "First commit"        # commit the changes
     ```
 
-9.  Finnaly you can push your changes.
+9.  Finally you can push your changes.
 
-    You modifications will be synced on your forked repo.
+    Your modifications will be synced on your forked repo.
     
     ```sh
     git push
     ```
 
-    after this few steps, the following message will be displayed on your repository.
+    after these few steps, the following message will be displayed on your repository.
 
-    <img src=img/contribute/pushed.png>
+    <img src=https://github.com/Schots/mlops_project/blob/main/img/pushed.png>
 
     now you can create your own [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
