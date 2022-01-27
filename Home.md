@@ -8,7 +8,7 @@ Here are some tools that you will need to install before building this project.
 
 * **Ubuntu/Debian/Mint:**
     
-    The [GNU make](https://www.gnu.org/software/make/) automates the install process of this package following rules defined on a Makefile. In Linux based OS's is likely that you already have `make` installed.
+    The [GNU make](https://www.gnu.org/software/make/) automates the install process of this package following rules defined on a Makefile. In Linux-based OS's is likely that you already have `make` installed.
 
     ```sh
     ~$ make --version
@@ -27,12 +27,12 @@ Here are some tools that you will need to install before building this project.
     sudo apt-get install build-essential
     ```
 
-    You also will need to install the Python 3.6 or higher.
+    You also will need to install Python 3.6 or higher.
 
     ```
     sudo apt-get install python3
     ```
-    you can also use [pyenv](https://github.com/pyenv/pyenv/) to manage different python versions. Pyenv can install different python versions and allows it to easily switch between them.
+    you can also use [pyenv](https://github.com/pyenv/pyenv/) to manage different Python versions. Without messing with your development environment, pyenv allows you to taste different types of python just by typing a command in terminal
 
 <br>
 
@@ -40,11 +40,11 @@ Here are some tools that you will need to install before building this project.
 
 Following the steps below you will be able to contribute to this project by creating scripts, packages, doing changes, and more. 
 
-Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you already contribute to open source using this tools you can skip to step 3.
+Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you already contribute to open source using these tools you can skip to step 3.
 
 1. Download git
 
-    Git is a version control tool, allowing many people can change files simultaneously, without the risk of lost changes or overwrite it.
+    Git is a version control tool, allowing many people can change files simultaneously, without the risk of lost changes or overwriting it.
 
     https://git-scm.com/downloads
 
@@ -104,20 +104,20 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
 
 7. Set up the environment
 
-    Create a python environment, using venv or any tool you desire. ***With the environment activated***, install the dependecies running:
+    Create a python environment, using venv or any tool you desire. ***With the environment activated***, install the dependencies running:
 
     ```sh
     make requirements
     ```
 
-    This is a very important step, that will check the python version installed, install the requirements and [pre-commit](https://pre-commit.com/)
+    This is a very important step, that will check the python version installed, install the requirements, and [pre-commit](https://pre-commit.com/)
 
 
 8. Creating a Pull Request
     
     a) Make your contributions! 
     
-    :warning: Before commit and push, **don't forget** of adding the new **dependencies** to the right files. 
+    :warning: Before committing and pushing, **don't forget** of add the new **dependencies** to the right files. 
 
     :no_entry_sign: <span style="color:red">**In this project the requirements.txt and requirements-dev-in.txt will be generated, please don´t edit them.**</span>
 
@@ -128,11 +128,11 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
 
     <br>
 
-    b) Commititing your changes!
+    b) Committing your changes!
     
-    This project uses [pre-commit](https://pre-commit.com/) which is a tool to of [Git hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) scripting. As the name suggest, pre-commit will perfom a series of scripting execution before commit the changes, **if all the hooks passes**, then the code will be commited.
+    This project uses [pre-commit](https://pre-commit.com/) which is a tool to of [Git hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) scripting. As the name suggests, pre-commit will perform a series of scripting execution before committing the changes, **if all the hooks pass**, then the code will be committed.
 
-    You can see these hooks configured in the root of the project inside a file _.pre-commit-config.yaml_. They're tasks like verify trailing spaces in the files, verify the code style and code errors.
+    You can see these hooks configured in the root of the project inside a file _.pre-commit-config.yaml_. They're tasks like verifying trailing spaces in the files, verifying the code style and code errors.
 
     You can also run pre-commit manually using:
 
