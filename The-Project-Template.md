@@ -52,3 +52,5 @@ Below is a description of every folder, and some files.
 
 
 --------
+
+also see the [ML experiment workflow](https://github.com/Schots/mlops_project/wiki/The-ML-Experiment-Workflow)
