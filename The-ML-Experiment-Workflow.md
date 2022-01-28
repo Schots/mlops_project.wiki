@@ -1,4 +1,4 @@
-In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. A script is already integrate to the project model, and will download the dataset when you prompt the command:
+In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. A script is already integrated into the project model, and will download the dataset when you prompt the command:
 
 ```sh
 make get_data
@@ -29,7 +29,7 @@ NO, you don't, you are an MLOps DS now!
 
 All the code that you need for cleaning, process, and feature creation will be inside the `src` directory. Use that knowledge you get from DA to start building the data transforming pipeline!
 
-Put the code to clean, validate, and fill missing in the `src/data/make_dataset.py`. Don't worry about how data will be transformed, just keep in mind that an automated tool will be in charge that gets data from the correct folder and apply the pipeline inside the script.
+Put the code to clean, validate, and fill missing in the src/data/make_dataset.py. Don't worry about how data will be transformed, just keep in mind that an automated tool will be in charge of getting data from the correct folder and applying the pipeline inside the script.
 
 ```
     ├── src
