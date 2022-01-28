@@ -97,4 +97,4 @@ The objective is to create your Branch and Pull Request, with a simple script as
 
     now you can create your own [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-<br>
+see also the [Project Template](https://github.com/Schots/mlops_project/wiki/The-Project-Template)
