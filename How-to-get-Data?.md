@@ -25,9 +25,9 @@ Create a new notebook, import the raw data, then explore, understand, plot beaut
 ```
  -Ok! I can also create a notebook to clean and transform data right? 
 
-NO, you don't, you are a MLOps DS now!
+NO, you don't, you are an MLOps DS now!
 
-All the code that you need for cleaning, process and feature creation will be inside the `src` directory. Use that knowledge you get from DA to start building the data transforming pipeline!
+All the code that you need for cleaning, process, and feature creation will be inside the `src` directory. Use that knowledge you get from DA to start building the data transforming pipeline!
 
 Put the code to clean, validate, and fill missing in the `src/data/make_dataset.py`. Don't worry about how data will be transformed, just keep in mind that an automated tool will be in charge that gets data from the correct folder and apply the pipeline inside the script.
 
@@ -39,19 +39,10 @@ Put the code to clean, validate, and fill missing in the `src/data/make_dataset.
     |       └── build_features.py
 ```
 
-Repeate the same process to feature creation, edit the `src/data/build_features.py` with the pipeline to create new features to the dataset. 
+Repeat the same process to feature creation, edit the `src/data/build_features.py` with the pipeline to create new features to the dataset. 
 
-........continuar
- An automated tool will use the data inside the `data/raw` as parameter to the make_dataset.py, and send the output the the folder (that will be created) `data/processed`.
+........CONTINUAR
 
+ An automated tool will use the data inside the `data/raw` as a parameter to the make_dataset.py, and send the output to the folder (that will be created) `data/processed`.
 
-
-
-
-
-
-
-
-Now its time to build some features. Still from the data analysis, you had discovered that two variables are highly correlated, and you decide to discard one of them, also discovered that you should normalize a variable to get better relationship with the target. 
-You then build a pipeline inside the `src/features/build_features.py`
 
