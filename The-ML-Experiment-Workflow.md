@@ -1,4 +1,4 @@
-In this project version, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. A script is already integrate to the project model, and will download the dataset when you prompt the command:
+In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. A script is already integrate to the project model, and will download the dataset when you prompt the command:
 
 ```sh
 make get_data
