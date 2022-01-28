@@ -1,4 +1,4 @@
-As you can see, these project has some directories and files. This project is based on [coockiecuter template](https://github.com/cookiecutter/cookiecutter).
+As you can see, these project has some directories and files, for organization purposes, this project is based on [coockiecuter template](https://github.com/cookiecutter/cookiecutter).
 
 Below is a description of every folder, and some files.
 
