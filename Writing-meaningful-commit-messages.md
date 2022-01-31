@@ -18,9 +18,20 @@ Writing meaningful commit messages has the same philosophy. Is a love letter to 
 Which verb tense to use? Should be capitlazed or not? These questions are always upon debate. But there is some consensus in what you should think when you are writing a commit message. In essential, a commit message 
 should have the following characteristics:
 
-- It should be understandable **even by seeing only the header of the message (we’ll talk about the header soon).**
+- It should be understandable **even by seeing only the header of the message**
 - It should be just enough, and not too detailed.
 - It should be unambiguous.
+
+```
+(Bad)
+update readme.md
+```
+
+```
+(Good)
+docs: correct spelling of README.md
+```
+
 
 In this project we are following the conventional commit message approach. Because is easy to a beginner to follow the rules. A conventional commit message has the following structure
 
