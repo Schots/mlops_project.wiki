@@ -16,7 +16,7 @@ Writing meaningful commit messages has the same philosophy. Is a love letter to 
 ## Characteristics
 
 Which verb tense to use? Should be capitlazed or not? These questions are always upon debate. But there is some consensus in what you should think when you are writing a commit message. In essential, a commit message 
-should have the following characteristics:
+should have the following characteristics according to [1]:
 
 - It should be understandable **even by seeing only the header of the message**
 - It should be just enough, and not too detailed.
