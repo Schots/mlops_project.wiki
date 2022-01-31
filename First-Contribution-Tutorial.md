@@ -2,10 +2,20 @@ If you already forked, cloned, and installed the requirements you can try this e
 
 The objective is to create your Branch and Pull Request, with a simple script as you will do when have been contributing to this project.
 
-Before start your new contributions don't forget of get the last version of this repository, this will made using git pull command.
+Before starting, your new contributions don't forget to get the last version of this repository.
 
-First you need to add this repository as a remote:
+First, you need to add this repository as a remote:
     
+    ```sh
+    git remote add upstream https://github.com/Schots/mlops_project.git
+    ```
+If you type `git remote -V` on the terminal, you will see the URLs from the origin (which is your fork), and the upstream (which is this).
+
+Now you can get the latest version of this repo by typing:
+
+    ```sh
+    git pull upstream <branch>
+    ```
 
 1.  Create a branch called new_branch
     
