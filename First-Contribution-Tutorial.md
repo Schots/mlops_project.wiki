@@ -2,7 +2,7 @@ If you already forked, cloned, and installed the requirements you can try this e
 
 The objective is to create your Branch and Pull Request, with a simple script as you will do when have been contributing to this project.
 
-Before starting, your new contributions don't forget to get the last version of this repository.
+Before starting your new contributions don't forget to get the last version of this repository.
 
 First, you need to add this repository as a remote:
     
