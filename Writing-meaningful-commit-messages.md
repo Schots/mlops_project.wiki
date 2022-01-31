@@ -22,6 +22,8 @@ should have the following characteristics:
 - It should be just enough, and not too detailed.
 - It should be unambiguous.
 
+Let's see some examples:
+
 ```
 (Bad)
 update readme.md
@@ -33,7 +35,8 @@ docs: correct spelling of README.md
 ```
 
 
-In this project we are following the conventional commit message approach. Because is easy to a beginner to follow the rules. A conventional commit message has the following structure
+In this project, we are following the conventional commit message approach. This approach is suitable for a beginner because is easy to follow the guidelines. 
+A conventional commit message has the following structure
 
 ```
 prefix(optional scope): description
@@ -51,14 +54,43 @@ feat: allow provided config object to extend other configs
 `extends` key in config file is now used for extending other config files
 ```
 
+This indicates this commit introduces a new feature.
+
+If you perform an isolated modification in the documentation (fixing 
+a typo in the docstrings from a python method, creating an example etc) you should use the `docs` prefix.
+
 ```
 docs: correct spelling of CHANGELOG
 ```
+
+You can use any of the following prefix
+
+```
+"feat","fix","ci","revert","model","docs","style","refactor","test" or "perf"
+```
+
+But don't be afraid of using the "wrong" prefix, it's ok to choose what you believe is more suitable 
+for your case. 
+
+If you want to become a more advanced user you can take some time to study here[2] about scope
 
 ```
 feat(lang): add polish language
 
 ```
+
+or the `!` mark 
+```
+fix!: remove pip 22.0.2 dependency
+
+Changes present in this commit must be removed
+after `pip-tools` team's solution regarding pip log bug 
+be merged and released
+
+Related to: https://github.com/jazzband/pip-tools/issues/1558
+
+```
+The exclamation mark `!` means that the commit is really important and the people reviewing or working on the project should read the ​ commit carefully.
 
 ## References
 [1]“Conventional Commits.” https://www.conventionalcommits.org/en/v1.0.0/ (accessed Jan. 31, 2022).
