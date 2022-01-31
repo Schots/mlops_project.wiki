@@ -1,7 +1,12 @@
 If you already forked, cloned, and installed the requirements you can try this example:
 
 The objective is to create your Branch and Pull Request, with a simple script as you will do when have been contributing to this project.
+
+Before start your new contributions don't forget of get the last version of this repository, this will made using git pull command.
+
+First you need to add this repository as a remote:
     
+
 1.  Create a branch called new_branch
     
     If you want to help to create new functionalities or change anything inside this project, you will do the changes on your branch and at the end of the process request your changes to be merged into main.
