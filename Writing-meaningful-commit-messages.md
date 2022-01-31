@@ -63,7 +63,7 @@ a typo in the docstrings from a python method, creating an example etc) you shou
 docs: correct spelling of CHANGELOG
 ```
 
-You can use any of the following prefix
+You can use any of the following prefixes
 
 ```
 "feat","fix","ci","revert","model","docs","style","refactor","test" or "perf"
@@ -90,7 +90,7 @@ be merged and released
 Related to: https://github.com/jazzband/pip-tools/issues/1558
 
 ```
-The exclamation mark `!` means that the commit is really important and the people reviewing or working on the project should read the ​ commit carefully.
+The exclamation mark `!` means that this commit is really important and the people reviewing or working on the project should read the ​ commit carefully.
 
 ## References
 [1]“Conventional Commits.” https://www.conventionalcommits.org/en/v1.0.0/ (accessed Jan. 31, 2022).
