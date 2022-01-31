@@ -17,6 +17,7 @@ Now you can get the latest version of this repo by typing:
     ```sh
     git pull upstream <branch>
     ```
+So, let's go!
 
 1.  Create a branch called new_branch
     
