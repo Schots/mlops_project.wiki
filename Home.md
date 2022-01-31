@@ -27,7 +27,7 @@ Here are some tools that you will need to install before building this project.
     sudo apt-get install build-essential
     ```
 
-    You also will need to install Python 3.6 or higher.
+    You also will need to install Python 3.8.10 or higher.
 
     ```
     sudo apt-get install python3
