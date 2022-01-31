@@ -9,7 +9,8 @@ First, you need to add this repository as a remote:
     ```sh
     git remote add upstream https://github.com/Schots/mlops_project.git
     ```
-If you type `git remote -V` on the terminal, you will see the URLs from the origin (which is your fork), and the upstream (which is this).
+
+Type `git remote -V` on the terminal, you will see the URLs from the origin (which is your fork), and the upstream (which is this).
 
 Now you can get the latest version of this repo by typing:
 
