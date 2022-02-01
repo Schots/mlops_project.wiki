@@ -4,9 +4,9 @@ Below is a description of every folder, and some files.
 
 ### Project Organization
 
-
+---
     ├── LICENSE
-    ├── **Makefile**                     <- Makefile with commands like `make data` or `make train`
+    ├── Makefile                     <- Makefile with commands like `make data` or `make train`
     ├── README.md                    <- The top-level README for developers using this project.
     │    
     ├── requirements-dev.in          <- The file where you should put the development dependencies like Black, Pytest, etc.
@@ -52,14 +52,14 @@ Below is a description of every folder, and some files.
     │   └── visualization            <- Scripts to create exploratory and results-oriented visualizations
     │       └── visualize.py
     │
-    ├── **configs**.ini                  <- is a configuration file used by ConfigParser, to provide paths and
+    ├── configs.ini                  <- is a configuration file used by ConfigParser, to provide paths and
     │                                   information about the package
     │
     ├── setup.py                     <- pip will use setup.py to install your module.
     │
-    └── **tox**.ini                      <- tox file with settings for running tox; see tox.readthedocs.io
+    └── tox.ini                      <- tox file with settings for running tox; see tox.readthedocs.io
 
-
+---
 
 
 see also the [ML experiment workflow](https://github.com/Schots/mlops_project/wiki/The-ML-Experiment-Workflow)
