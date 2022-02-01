@@ -48,6 +48,8 @@ Below is a description of every folder, and some files.
     │   └── visualization  <- Scripts to create exploratory and results-oriented visualizations
     │       └── visualize.py
     │
+    ├── setup.py           <- pip will use setup.py to install your module.[Read more](https://docs.python.org/3/library/distutils.html)
+    │
     └── tox.ini            <- tox file with settings for running tox; see tox.readthedocs.io
 
 
