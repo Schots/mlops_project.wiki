@@ -114,4 +114,4 @@ So, let's go!
 
     now you can create your own [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-see also the [Project Template](https://github.com/Schots/mlops_project/wiki/The-Project-Template)
+See also the [Project Template](https://github.com/Schots/mlops_project/wiki/The-Project-Template), [How to Write goo Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
