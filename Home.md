@@ -14,7 +14,7 @@ Here are some tools that you will need to install before building this project.
     ~$ make --version
 
     GNU Make 4.2.1
-    Built for x86_64-pc-linux-gnu
+    Built for x86_64-pc-Linux-gnu
     Copyright (C) 1988-2016 Free Software Foundation, Inc.
     License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
     This is free software: you are free to change and redistribute it.
@@ -38,7 +38,7 @@ Here are some tools that you will need to install before building this project.
     https://www.python.org/downloads/
     ```
     
-    you can also use [pyenv](https://github.com/pyenv/pyenv/) to manage different Python versions. Without messing with your development environment, pyenv allows you to taste different types of python just by typing a command in terminal.
+    you can also use [pyenv](https://github.com/pyenv/pyenv/) to manage different Python versions. Without messing with your development environment, pyenv allows you to taste different types of python just by typing a command in the terminal.
 
 <br>
 
@@ -58,7 +58,7 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
 
     https://github.com/
 
-3. Create your personal access token
+3. Create your access token
 
     The support for password authentication was removed, you need to use a personal access token to manage your repositories via terminal.
 
@@ -96,7 +96,7 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
 
 6. Create your branch
 
-    Create your own branch open a terminal inside the repository forked and type:
+    Create your branch open a terminal inside the repository forked and type:
     
     ```sh
     git checkout -b my_branch
@@ -146,10 +146,10 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
     pre-commit run --all-files
     ```
 
-    b) Push to sync your local repository with your own remote repository. 
+    b) Push to sync your local repository with your remote repository. 
     
     Now, you'll be able to create a [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request).
 
 ---
 
-See also [First Contribution Tutorial](https://github.com/Schots/mlops_project/wiki/First-contribution-tutorial), [How to Write Good Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
+See also [First Contribution Tutorial](https://github.com/Schots/mlops_project/wiki/First-contribution-tutorial), [Writing Good Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
