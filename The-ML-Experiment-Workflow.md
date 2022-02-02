@@ -1,6 +1,6 @@
 #### Downloading Data
 
-In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. After getting the auth key ([see how](https://github.com/Schots/mlops_project/wiki/Configure-the-Kaggle's-API-credentials)), you can use the command:
+In this version of the project, we will be using the [titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. After getting and setting up the auth key on your system ([see how](https://github.com/Schots/mlops_project/wiki/Configure-the-Kaggle's-API-credentials)), you can use the command:
 
 ```sh
 make get_data
@@ -16,6 +16,8 @@ after this, the folders `data/raw` will be created on the root of the project, w
 
 Now we have data in the project, but you may think "Ok, what's the next step?"
 
+#### Analyze the Data!
+
 It's time for some Data Analysis, and the `notebooks` folder is there for that purpose!
 Create a new notebook, import the raw data, then explore, understand, plot beautiful charts and get some insights!
 
@@ -30,6 +32,8 @@ Create a new notebook, import the raw data, then explore, understand, plot beaut
 NO, you don't, you are an MLOps DS now!
 
 All the code that you need for cleaning, process, and feature creation will be inside the `src` directory. Use that knowledge you get from DA to start building the data transforming pipeline!
+
+#### Clean and Process the Data!
 
 Put the code to clean, validate, and fill missing in the src/data/make_dataset.py. Don't worry about how data will be transformed, just keep in mind that an automated tool will be in charge of getting data from the correct folder and applying the pipeline inside the script.
 
