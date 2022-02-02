@@ -1,4 +1,4 @@
-In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. But first, you need to get Kaggle's beta API auth key.
+In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. But first, you need to get Kaggle's API auth key.
 
 #### Configuring the Kaggle's API
 
