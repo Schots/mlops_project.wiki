@@ -1,6 +1,6 @@
 #### Downloading Data
 
-In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. After getting the auth key, you can the script that is already integrated into the project model, and will download the dataset when you prompt the command:
+In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. After getting the auth key ([see how](https://github.com/Schots/mlops_project/wiki/Configure-the-Kaggle's-API-credentials)), you can use the command:
 
 ```sh
 make get_data
