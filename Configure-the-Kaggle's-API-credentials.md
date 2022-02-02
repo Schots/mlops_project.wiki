@@ -30,3 +30,4 @@ Check if everything is ok typing:
 $KAGGLE_USERNAME   # or $KAGGLE_KEY
 ```
 
+See also [The ML Experiment Workflow](https://github.com/Schots/mlops_project/wiki/The-ML-Experiment-Workflow)
