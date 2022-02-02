@@ -62,7 +62,7 @@ So, let's go!
 
 5.  Put dependencies on the right files. 
 
-    As the script needs on ***passlib*** library, edit the _requirements.in_ file and include this dependency.
+    As the script needs on ***passlib*** library, edit the _requirements. in_ file and include this dependency.
 
     _requirements.in_ :
 
@@ -114,4 +114,4 @@ So, let's go!
 
     now you can create your own [Pull Request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request-from-a-fork)
 
-See also the [Project Template](https://github.com/Schots/mlops_project/wiki/The-Project-Template), [How to Write goo Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
+See also the [Project Template](https://github.com/Schots/mlops_project/wiki/The-Project-Template), [Writing Good Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
