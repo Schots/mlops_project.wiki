@@ -8,8 +8,8 @@ The Kaggle's beta API key allows you to interact with Competitions and Datasets 
 
 1. Download Kaggle's beta API key
 
-- Go to your profile, and click on your picture on top left, and next click in "Account";
-- Scroll down and click in "Create New API Token", it will download your Kaggle's key (you can expire the token anytime clickin in "Expire API Token");
+- Go to your profile, click on your picture on the top left, and next click on "Account";
+- Scroll down and click in "Create New API Token", it will download your Kaggle's key (you can expire the token anytime clicking in "Expire API Token");
 
 2. Configure API Credentials
 
