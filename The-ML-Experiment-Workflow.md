@@ -2,7 +2,7 @@
 
 In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. But first, you need to get Kaggle's beta API auth key.
 
-#### Prerequisites - Kaggle's beta API
+#### Prerequisites - Kaggle's API
 
 The Kaggle's beta API key allows you to interact with Competitions and Datasets to download data, make submissions, and more via the command line.
 
