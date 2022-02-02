@@ -35,6 +35,8 @@ update readme.md
 docs: correct spelling of README.md
 ```
 
+## 3-a) The simple and generic structure for a good commit
+
 In this project, we are following the conventional commit message approach. This approach is suitable for a beginner because is easy to follow the guidelines. 
 A conventional commit message has the following structure
 
@@ -64,7 +66,7 @@ docs: correct spelling on the docstrings
 But don't be afraid of using the "wrong" prefix, it's ok to choose what you believe is more suitable 
 for your case. 
 
-## 3-a) How can I give context to my commits? Scope.
+## 3-b) How can I give context to my commits? Scope.
 
 If you want to become a more advanced user you can use scope. The scope is a way to be more specific about what you are doing and can be used to organize a group of commits. Let's take a look at the following example
 
@@ -75,7 +77,7 @@ Sklearn is not compatible with this model. Thus, we need to remove the dependenc
 
 ```
 
-## 3-b) How to draw attention to a specific commit?
+## 3-c) How to draw attention to a specific commit?
 
 Suppose you sent a pull-request containing several commits. How to communicate to reviewers that some commits should be carefully reviewed? That they need to read the entire message? One way to do this is to use the exclamation mark `!`.
 
@@ -103,7 +105,7 @@ if the dataset is not well-represented.
 
 ```
 
-## 3-c) Resume: Table of prefix and the corresponding description 
+## 3-d) Resume: Table of prefixes and the corresponding descriptions 
 
 Here we are going to show you two tables of prefixes and the corresponding descriptions. In the future, as we learn more about MlOps, we will keep adding more prefixes that we think are suitable for MlOps. 
 
