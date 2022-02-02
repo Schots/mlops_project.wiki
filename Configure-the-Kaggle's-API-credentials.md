@@ -17,8 +17,15 @@ The Kaggle's beta API key allows you to interact with Competitions and Datasets 
 ```sh
 chmod 600 ~/.kaggle/kaggle.json
 ```
-- You can also choose to export your Kaggle username and token to the environment:
+
+You can also choose to export your Kaggle username and token to the environment:
+
 ```sh
 export KAGGLE_USERNAME=yourkaggleusername
 export KAGGLE_KEY=xxxxxxxxxxxxxx
+```
+Check if everything is ok typing:
+
+```sh
+$KAGGLE_USERNAME   # or $KAGGLE_KEY
 ```
