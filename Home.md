@@ -152,4 +152,4 @@ Steps  1 to 2 are just if you are not familiarized with Git & Github.com. If you
 
 ---
 
-See also [First Contribution Tutorial](https://github.com/Schots/mlops_project/wiki/First-contribution-tutorial) for further information.
+See also [First Contribution Tutorial](https://github.com/Schots/mlops_project/wiki/First-contribution-tutorial), [How to Write Good Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
