@@ -25,8 +25,6 @@ export KAGGLE_USERNAME=yourkaggleusername
 export KAGGLE_KEY=xxxxxxxxxxxxxx
 ```
 
-1. Download Kaggle's beta API key
-
 #### Downloading Data
 
 In this version of the project, we will be using the [Titanic](https://www.kaggle.com/c/titanic) dataset from the Kaggle competition. After getting the auth key, you can the script that is already integrated into the project model, and will download the dataset when you prompt the command:
