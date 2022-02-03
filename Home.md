@@ -1,1 +1,1 @@
-Welcome to the mlops_project wiki!
+<h1 align=center> Welcome to the MLOps Project wiki! </h1>
