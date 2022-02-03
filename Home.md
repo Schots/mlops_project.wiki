@@ -47,7 +47,7 @@ To contribute to this project, you will need to download Git and have an account
 
 😵 If you are new to Github or this is the first project you contribute, follow [this tutorial](https://github.com/Schots/mlops_project/wiki/2.-Getting-started) 
 
-😎 If you already familiar with GitHub and know how to contribute to open source projects, follow these links to learn more about the [project's structure](https://github.com/Schots/mlops_project/wiki/3.-The-Project-Template) and [how to contribute to the MLops Project]
+😎 If you already familiar with GitHub and know how to contribute to open source projects, follow these links to learn more about the [project's structure](https://github.com/Schots/mlops_project/wiki/2.-The-Project-Template) and [how to contribute to the MLops Project]
 
 ---
 
