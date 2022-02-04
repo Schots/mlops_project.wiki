@@ -23,7 +23,7 @@ Here are some tools that you will need to install before building this project.
     or download and install,
 
     ```
-    https://www.python.org/downloads/
+    [https://www.python.org/downloads/](https://www.python.org/downloads/)
     ```
     
     you can also use [pyenv](https://github.com/pyenv/pyenv/) to manage different Python versions. Without messing with your development environment, pyenv allows you to taste different types of python just by typing a command in the terminal.
