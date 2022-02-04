@@ -9,28 +9,17 @@ Here are some tools that you will need to install before building this project.
     
     The [GNU make](https://www.gnu.org/software/make/) automates the install process of this package following rules defined on a Makefile. In Linux-based OS's is likely that you already have `make` installed.
 
-    ```sh
-    ~$ make --version
 
-    GNU Make 4.2.1
-    Built for x86_64-pc-Linux-gnu
-    Copyright (C) 1988-2016 Free Software Foundation, Inc.
-    License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
-    This is free software: you are free to change and redistribute it.
-    There is NO WARRANTY, to the extent permitted by law.
-    ```
+    <img width=700px src=https://github.com/maikereis/mlops_project/blob/maike_branch/img/home/make_version.png>
 
     if you don't have, install using:
-
-    ```sh
-    sudo apt-get install build-essential
-    ```
+    
+    <img width=700px src=https://github.com/maikereis/mlops_project/blob/maike_branch/img/home/install_build_essential.png>
 
     You also will need to install Python 3.8.10 or higher.
 
-    ```
-    sudo apt-get install python3
-    ```
+    <img width=700px src=https://github.com/maikereis/mlops_project/blob/maike_branch/img/home/install_python.png>
+
     or download and install,
 
     ```
