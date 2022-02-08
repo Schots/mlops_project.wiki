@@ -37,4 +37,4 @@ To contribute to this project, you will need to download Git and have an account
 
 ---
 
-See also [Getting Started](https://github.com/Schots/mlops_project/wiki/2.-Getting-started), [Writing Good Commit Messages](https://github.com/Schots/mlops_project/wiki/Writing-Meaningful-Commit-Messages)
+See also [Getting Started](https://github.com/Schots/mlops_project/wiki/2.-Getting-started), [Writing Good Commit Messages](https://github.com/Schots/mlops_project/wiki/5.-Writing-Meaningful-Commit-Messages)
