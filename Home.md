@@ -9,15 +9,15 @@ Here are some tools that you will need to install before building this project.
     
     The [GNU make](https://www.gnu.org/software/make/) automates the install process of this package following rules defined on a Makefile. In Linux-based OS's is likely that you already have `make` installed.
 
-    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/home/make_version.png>
+    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/wiki/home/make_version.png>
 
     if you don't have, install using:
     
-    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/home/install_build_essential.png>
+    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/wiki/home/install_build_essential.png>
 
     You also will need to install Python 3.8.10 or higher.
 
-    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/home/install_python.png>
+    <img width=750px src=https://github.com/Schots/mlops_project/blob/main/img/wiki/home/install_python.png>
 
     or download and install
 
